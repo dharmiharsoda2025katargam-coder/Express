@@ -1,0 +1,11 @@
+npx express-generator -e
+
+npm i nodemon
+
+change script
+
+ "scripts": {
+    "start": "nodemon ./bin/www"
+  },
+
+  npm i mongoose

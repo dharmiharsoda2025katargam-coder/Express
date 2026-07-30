@@ -1,0 +1,28 @@
+Express js
+=> framework => node js
+=> advance functionality , packages
+=> routing
+
+ejs
+=> templete files 
+=> UI => .ejs
+=> ejs files => folder name must be [ views ]
+
+nodemon
+=> live update , changes
+
+
+node package manager => init
+
+=> npm init
+
+npm i express
+npm i ejs
+npm i nodemon
+
+npm i express ejs nodemon
+
+"scripts": {
+    "start" : "nodemon app.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },

@@ -1,0 +1,26 @@
+
+<form action="/createData">
+    name = <input type="text" name="name" id="" > <br><br>
+    age = <input type="number" name="age" id=""> <br><br>
+    <button type="submit">submit</button>
+</form>
+
+<table border="">
+    <tr>
+        <td>Name</td>
+        <td>Age</td>
+        <td>DELETE</td>
+        <td>
+            <button>
+                <a href="/deleteData/<%= i.id%>">DELETE</a>
+            </button>
+        </td>
+    </tr>
+    <% allData.map((i,index)=>{
+        %>
+        <tr>
+            <td><%= i.name %></td>
+            <td><%= i.age%></td>
+        </tr>
+   <% }) %>
+</table>
